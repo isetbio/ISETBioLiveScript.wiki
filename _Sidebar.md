@@ -2,5 +2,4 @@
 * [Installation](Installation)
 * [Overview](Overview)
     * [Human](Human)
-    * [General](General)
     * [Tree Shrew](Tree-shrew)
