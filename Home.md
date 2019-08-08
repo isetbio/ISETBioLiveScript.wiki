@@ -2,7 +2,7 @@ The [ISETBioLiveScript](https://github.com/isetbio/ISETBioLiveScript/wiki) repos
 
 To run these live scripts, you must have this repository as well as [ISETBio and its dependencies](https://github.com/isetbio/isetbio/wiki/Installation) installed on your path.  
 
-**Note** The live script technology is memory intensive.  That is why we separated the live scripts from the ISETBio repository.  That repository includes many m-file tutorials (t_*) that are part of ISETBio distribution.  You may find those useful.
+**Note** The live script technology is memory intensive.  That is why we separated the live scripts from the ISETBio repository.  That repository includes many [m-file tutorials](https://github.com/isetbio/isetbio/tree/master/tutorials) that are part of ISETBio distribution.  You may find those useful.
 
 
 
