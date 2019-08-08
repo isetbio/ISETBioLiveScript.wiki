@@ -1,6 +1,6 @@
 
 <p align="center">
-<img src="https://github.com/isetbio/ISETBioLiveScript/wiki/images/LiveScriptExample1.png" width="384" height="384">
+<img src="https://github.com/isetbio/ISETBioLiveScript/wiki/images/LiveScriptExample1.png" width="512" height="384">
 </p>
 
 This [ISETBioLiveScript](https://github.com/isetbio/ISETBioLiveScript/wiki) repository includes [MATLAB live scripts](https://www.mathworks.com/help/matlab/matlab_prog/what-is-a-live-script-or-function.html) that illustrate typical computations using [ISETBio methods](https://github.com/isetbio/isetbio/wiki). This is a growing repository; we try to keep the wiki updated, but we may fall behind. It is best to check the directories for new scripts.
