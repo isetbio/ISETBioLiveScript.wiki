@@ -1,5 +1,5 @@
 
-The following is a list of live scripts:
+A brief overview of the live scripts.  For more details, see the individual pages on the sidebar at the right.
 
 ## Human
 ### Cone Mosaic
