@@ -1,4 +1,3 @@
-## Tree Shrew
 ### Cone Mosaic
 * **ls_coneMosaicAndPSF_TreeShrew_Vs_Human** - Script illustrating the relationship between cone spacing and point spread function in the default cone mosaic and optics models for the treeshrew and the human visual system
 * **ls_coneMosaicTreeShrew** - Introductory script illustrating aspects of the TreeShrew cone mosaic
