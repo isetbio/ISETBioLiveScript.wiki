@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Installation)
-* Live scripts
+* [Overview](Overview)
     * [Human](Human)
     * [General](General)
     * [Tree Shrew](Tree-shrew)
